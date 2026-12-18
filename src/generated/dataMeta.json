@@ -72,8 +72,13 @@
         "week": 14,
         "gamesPlayed": 15,
         "gamesScheduled": 15
+      },
+      {
+        "week": 15,
+        "gamesPlayed": 1,
+        "gamesScheduled": 16
       }
     ]
   },
-  "updatedAt": "2026-12-16T04:46:07.619Z"
+  "updatedAt": "2026-12-18T16:17:14.387Z"
 }
